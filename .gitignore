@@ -1,4 +1,4 @@
 Libraries/libiPhone-lib.a
-build/
+/build/
 *.ipa
 .DS_Store
