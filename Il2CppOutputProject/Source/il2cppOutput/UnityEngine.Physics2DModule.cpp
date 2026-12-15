@@ -109,6 +109,7 @@ struct NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB;
 struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
 struct PhysicsLowLevelSettings2D_tF206E546D5349E4321B3830F85EE83C9EC5141CA;
 struct PhysicsShapeGroup2D_tDD50752FEA50CB691889997A8E0E2789F26DA003;
+struct PlatformEffector2D_t35F54647A4B8F8D480A34B8353F09FBF20A53AF3;
 struct PolygonCollider2D_t7CEFFFEE6522175436B408712B052D236889C89E;
 struct RenderPipelineAsset_t5F9BF815BF931E1314B184E7F9070FB649C7054E;
 struct Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F;
@@ -309,6 +310,7 @@ IL2CPP_EXTERN_C const RuntimeMethod* MarshalledUnityObject_MarshalNotNull_TisCom
 IL2CPP_EXTERN_C const RuntimeMethod* MarshalledUnityObject_MarshalNotNull_TisDistanceJoint2D_t1B81387636695A54A7F6AE78FF2773202AF4AE2D_m312472B885EA161387EFBB71A60A2968F9E25C63_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* MarshalledUnityObject_MarshalNotNull_TisEdgeCollider2D_tB7A39F2B1345894C40577A62FD62244702DE3710_m954CF3421141D7F3EEB9CD1B359F09AB3E5731DD_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* MarshalledUnityObject_MarshalNotNull_TisJoint2D_tFA088656425446CDA98555EC8A0E5FE25945F843_m9B7A56B7194C069ECA4ACDB79DF721523381449D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* MarshalledUnityObject_MarshalNotNull_TisPlatformEffector2D_t35F54647A4B8F8D480A34B8353F09FBF20A53AF3_mEB38F5CF9270D78B22A914FA9FCDE8B07FE64DD0_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* MarshalledUnityObject_MarshalNotNull_TisPolygonCollider2D_t7CEFFFEE6522175436B408712B052D236889C89E_m6C4EA45043B2C18969005833EA2A906208B48C9E_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* MarshalledUnityObject_MarshalNotNull_TisRigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F_mF75744C9E4F665F5AB594D683BADEEC3D47BC2BF_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* MarshalledUnityObject_Marshal_TisRigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F_m37C198BE767A2A69E75DB474F5803908CB9EA51F_RuntimeMethod_var;
@@ -3430,6 +3432,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Rigidbody2D_AddForce_Internal_mEB52E31C5
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Rigidbody2D_AddForce_Internal_Injected_m0F88F3DAD58E7A647F01447ABBAC216D9425715E (intptr_t ___0__unity_self, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* ___1_force, int32_t ___2_mode, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Component__ctor_m4319162A6E6B02301078C1233F6E7F4A3E735486 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Collider2D_get_isTrigger_Injected_m3CD8A2721506D3844FFC93FA1A13E1380E674895 (intptr_t ___0__unity_self, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Collider2D_set_usedByEffector_Injected_m61B884EB88C8982D7C28B1B9D96D30BFFCD2CDC4 (intptr_t ___0__unity_self, bool ___1_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Collider2D_get_offset_Injected_m3F229BF7CD87299502C319B0838625030C2A6E12 (intptr_t ___0__unity_self, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* ___1_ret, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Collider2D_get_attachedRigidbody_Injected_m334B725BE20CCAAB8ADA90A44E51738A392DD791 (intptr_t ___0__unity_self, const RuntimeMethod* method) ;
 inline Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* Unmarshal_UnmarshalUnityObject_TisRigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F_m6DCC2C4311C6B3B128248EA012D28F3A8CAAEA50_inline (intptr_t ___0_gcHandlePtr, const RuntimeMethod* method)
@@ -3534,6 +3537,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float DistanceJoint2D_get_distance_Injected_m
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DistanceJoint2D_set_distance_Injected_m2505C35B714F925C41960F5046EC670D434F7AFE (intptr_t ___0__unity_self, float ___1_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DistanceJoint2D_set_maxDistanceOnly_Injected_mC92F97D492E52EA5686018A0528545977CC5B569 (intptr_t ___0__unity_self, bool ___1_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredJoint2D__ctor_mF490146220001E0121B7CFDF4D2A6C53F1633CB7 (AnchoredJoint2D_t912CA383672E7BBF63D331BEA84F794488864C63* __this, const RuntimeMethod* method) ;
+inline intptr_t MarshalledUnityObject_MarshalNotNull_TisPlatformEffector2D_t35F54647A4B8F8D480A34B8353F09FBF20A53AF3_mEB38F5CF9270D78B22A914FA9FCDE8B07FE64DD0_inline (PlatformEffector2D_t35F54647A4B8F8D480A34B8353F09FBF20A53AF3* ___0_obj, const RuntimeMethod* method)
+{
+	return ((  intptr_t (*) (PlatformEffector2D_t35F54647A4B8F8D480A34B8353F09FBF20A53AF3*, const RuntimeMethod*))MarshalledUnityObject_MarshalNotNull_TisRuntimeObject_mEB1AA6B672D00242BB9DCE007056EC0E9C8DB075_gshared_inline)(___0_obj, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlatformEffector2D_set_useOneWay_Injected_mF9D0F341A96FF53FB8CF904D98E28DC0E137FE5F (intptr_t ___0__unity_self, bool ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlatformEffector2D_set_surfaceArc_Injected_m7A76C54520D2D3F3EF96FEC9FDC9F5B20AC70D53 (intptr_t ___0__unity_self, float ___1_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF (ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhysicsLowLevelSettings2D_Reset_mC8730CC0A5B9732A4265BB19EFA56C25EB89CE8D (PhysicsLowLevelSettings2D_tF206E546D5349E4321B3830F85EE83C9EC5141CA* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhysicsWorldDefinition__ctor_m4E6BE89989887F7032C65DE29D48541F59454D97 (PhysicsWorldDefinition_tF7A41D5A7B832BB86369A2ACE30DB5F730080420* __this, bool ___0_useSettings, const RuntimeMethod* method) ;
@@ -7789,6 +7798,41 @@ IL_000f:
 		return L_2;
 	}
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Collider2D_set_usedByEffector_mEF3DE09BBDE852262DAA80F4229CAB6BB42CC8DB (Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MarshalledUnityObject_MarshalNotNull_TisCollider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52_mEEA1C36090C2581A8C78F304909A57CA5B755023_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	intptr_t G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	intptr_t G_B1_0;
+	memset((&G_B1_0), 0, sizeof(G_B1_0));
+	{
+		intptr_t L_0;
+		L_0 = MarshalledUnityObject_MarshalNotNull_TisCollider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52_mEEA1C36090C2581A8C78F304909A57CA5B755023_inline(__this, MarshalledUnityObject_MarshalNotNull_TisCollider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52_mEEA1C36090C2581A8C78F304909A57CA5B755023_RuntimeMethod_var);
+		intptr_t L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000f;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF(__this, NULL);
+		G_B2_0 = G_B1_0;
+	}
+
+IL_000f:
+	{
+		bool L_2 = ___0_value;
+		Collider2D_set_usedByEffector_Injected_m61B884EB88C8982D7C28B1B9D96D30BFFCD2CDC4(G_B2_0, L_2, NULL);
+		return;
+	}
+}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Collider2D_get_offset_m6DC45B352DDE28C7B08607BFA3BECEC6E5F31914 (Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8215,6 +8259,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Collider2D_get_isTrigger_Injected_m3CD8A
 	_il2cpp_icall_func = (Collider2D_get_isTrigger_Injected_m3CD8A2721506D3844FFC93FA1A13E1380E674895_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.Collider2D::get_isTrigger_Injected(System.IntPtr)");
 	bool icallRetVal = _il2cpp_icall_func(___0__unity_self);
 	return icallRetVal;
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Collider2D_set_usedByEffector_Injected_m61B884EB88C8982D7C28B1B9D96D30BFFCD2CDC4 (intptr_t ___0__unity_self, bool ___1_value, const RuntimeMethod* method) 
+{
+	typedef void (*Collider2D_set_usedByEffector_Injected_m61B884EB88C8982D7C28B1B9D96D30BFFCD2CDC4_ftn) (intptr_t, bool);
+	static Collider2D_set_usedByEffector_Injected_m61B884EB88C8982D7C28B1B9D96D30BFFCD2CDC4_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (Collider2D_set_usedByEffector_Injected_m61B884EB88C8982D7C28B1B9D96D30BFFCD2CDC4_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.Collider2D::set_usedByEffector_Injected(System.IntPtr,System.Boolean)");
+	_il2cpp_icall_func(___0__unity_self, ___1_value);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Collider2D_get_offset_Injected_m3F229BF7CD87299502C319B0838625030C2A6E12 (intptr_t ___0__unity_self, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* ___1_ret, const RuntimeMethod* method) 
 {
@@ -9426,6 +9478,92 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DistanceJoint2D_set_maxDistanceOnly_Inje
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlatformEffector2D_set_useOneWay_m471563E9B6A5AB0400EA32D3DAC27A9718FE375F (PlatformEffector2D_t35F54647A4B8F8D480A34B8353F09FBF20A53AF3* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MarshalledUnityObject_MarshalNotNull_TisPlatformEffector2D_t35F54647A4B8F8D480A34B8353F09FBF20A53AF3_mEB38F5CF9270D78B22A914FA9FCDE8B07FE64DD0_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	intptr_t G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	intptr_t G_B1_0;
+	memset((&G_B1_0), 0, sizeof(G_B1_0));
+	{
+		intptr_t L_0;
+		L_0 = MarshalledUnityObject_MarshalNotNull_TisPlatformEffector2D_t35F54647A4B8F8D480A34B8353F09FBF20A53AF3_mEB38F5CF9270D78B22A914FA9FCDE8B07FE64DD0_inline(__this, MarshalledUnityObject_MarshalNotNull_TisPlatformEffector2D_t35F54647A4B8F8D480A34B8353F09FBF20A53AF3_mEB38F5CF9270D78B22A914FA9FCDE8B07FE64DD0_RuntimeMethod_var);
+		intptr_t L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000f;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF(__this, NULL);
+		G_B2_0 = G_B1_0;
+	}
+
+IL_000f:
+	{
+		bool L_2 = ___0_value;
+		PlatformEffector2D_set_useOneWay_Injected_mF9D0F341A96FF53FB8CF904D98E28DC0E137FE5F(G_B2_0, L_2, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlatformEffector2D_set_surfaceArc_mE0F36334C5F0A2C7CCCF8BAFDA8DD022B1C05440 (PlatformEffector2D_t35F54647A4B8F8D480A34B8353F09FBF20A53AF3* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MarshalledUnityObject_MarshalNotNull_TisPlatformEffector2D_t35F54647A4B8F8D480A34B8353F09FBF20A53AF3_mEB38F5CF9270D78B22A914FA9FCDE8B07FE64DD0_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	intptr_t G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	intptr_t G_B1_0;
+	memset((&G_B1_0), 0, sizeof(G_B1_0));
+	{
+		intptr_t L_0;
+		L_0 = MarshalledUnityObject_MarshalNotNull_TisPlatformEffector2D_t35F54647A4B8F8D480A34B8353F09FBF20A53AF3_mEB38F5CF9270D78B22A914FA9FCDE8B07FE64DD0_inline(__this, MarshalledUnityObject_MarshalNotNull_TisPlatformEffector2D_t35F54647A4B8F8D480A34B8353F09FBF20A53AF3_mEB38F5CF9270D78B22A914FA9FCDE8B07FE64DD0_RuntimeMethod_var);
+		intptr_t L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000f;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		ThrowHelper_ThrowNullReferenceException_mA9C7629D32240EE0218631933DAC647668CA63CF(__this, NULL);
+		G_B2_0 = G_B1_0;
+	}
+
+IL_000f:
+	{
+		float L_2 = ___0_value;
+		PlatformEffector2D_set_surfaceArc_Injected_m7A76C54520D2D3F3EF96FEC9FDC9F5B20AC70D53(G_B2_0, L_2, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlatformEffector2D_set_useOneWay_Injected_mF9D0F341A96FF53FB8CF904D98E28DC0E137FE5F (intptr_t ___0__unity_self, bool ___1_value, const RuntimeMethod* method) 
+{
+	typedef void (*PlatformEffector2D_set_useOneWay_Injected_mF9D0F341A96FF53FB8CF904D98E28DC0E137FE5F_ftn) (intptr_t, bool);
+	static PlatformEffector2D_set_useOneWay_Injected_mF9D0F341A96FF53FB8CF904D98E28DC0E137FE5F_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (PlatformEffector2D_set_useOneWay_Injected_mF9D0F341A96FF53FB8CF904D98E28DC0E137FE5F_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.PlatformEffector2D::set_useOneWay_Injected(System.IntPtr,System.Boolean)");
+	_il2cpp_icall_func(___0__unity_self, ___1_value);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlatformEffector2D_set_surfaceArc_Injected_m7A76C54520D2D3F3EF96FEC9FDC9F5B20AC70D53 (intptr_t ___0__unity_self, float ___1_value, const RuntimeMethod* method) 
+{
+	typedef void (*PlatformEffector2D_set_surfaceArc_Injected_m7A76C54520D2D3F3EF96FEC9FDC9F5B20AC70D53_ftn) (intptr_t, float);
+	static PlatformEffector2D_set_surfaceArc_Injected_m7A76C54520D2D3F3EF96FEC9FDC9F5B20AC70D53_ftn _il2cpp_icall_func;
+	if (!_il2cpp_icall_func)
+	_il2cpp_icall_func = (PlatformEffector2D_set_surfaceArc_Injected_m7A76C54520D2D3F3EF96FEC9FDC9F5B20AC70D53_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.PlatformEffector2D::set_surfaceArc_Injected(System.IntPtr,System.Single)");
+	_il2cpp_icall_func(___0__unity_self, ___1_value);
+}
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif

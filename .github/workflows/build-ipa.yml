@@ -4,6 +4,9 @@ on:
   push:
   workflow_dispatch:
 
+env:
+  APP_NAME: via-gra-rou
+
 jobs:
   build:
     runs-on: macos-15
@@ -13,6 +16,9 @@ jobs:
 
       - name: Restore large Unity library (>100 Mo, stored compressed)
         run: xz -d -k -f Libraries/libiPhone-lib.a.xz
+
+      - name: Set app name
+        run: /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName $APP_NAME" Info.plist
 
       - name: Build (no code signing)
         run: |
@@ -28,6 +34,7 @@ jobs:
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
             DEVELOPMENT_TEAM="" \
+            PRODUCT_NAME_APP="$APP_NAME" \
             build 2>&1 | tee xcodebuild.log | grep -E "error:|BUILD (SUCCEEDED|FAILED)" || (tail -n 100 xcodebuild.log; exit 1)
 
       - name: Package IPA
@@ -36,13 +43,13 @@ jobs:
           echo "App: $APP"
           mkdir -p Payload
           cp -R "$APP" Payload/
-          zip -qry unsigned.ipa Payload
-          ls -lh unsigned.ipa
+          zip -qry "$APP_NAME.ipa" Payload
+          ls -lh "$APP_NAME.ipa"
 
       - uses: actions/upload-artifact@v5
         with:
-          name: unsigned-ipa
-          path: unsigned.ipa
+          name: ${{ env.APP_NAME }}-ipa
+          path: ${{ env.APP_NAME }}.ipa
 
       - name: Upload build log on failure
         if: failure()

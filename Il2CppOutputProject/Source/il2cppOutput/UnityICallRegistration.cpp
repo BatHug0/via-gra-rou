@@ -898,6 +898,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Application_OpenURL_Injected();
 		Register_UnityEngine_Application_OpenURL_Injected();
 
+		//System.Void UnityEngine.Application::Quit(System.Int32)
+		void Register_UnityEngine_Application_Quit();
+		Register_UnityEngine_Application_Quit();
+
 		//System.Void UnityEngine.Application::get_streamingAssetsPath_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
 		void Register_UnityEngine_Application_get_streamingAssetsPath_Injected();
 		Register_UnityEngine_Application_get_streamingAssetsPath_Injected();
@@ -1019,6 +1023,50 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_AudioSettings_StopAudioOutput();
 
 	//End Registrations for type : UnityEngine.AudioSettings
+
+	//Start Registrations for type : UnityEngine.AudioSource
+
+		//System.Boolean UnityEngine.AudioSource::get_isPlaying_Injected(System.IntPtr)
+		void Register_UnityEngine_AudioSource_get_isPlaying_Injected();
+		Register_UnityEngine_AudioSource_get_isPlaying_Injected();
+
+		//System.Single UnityEngine.AudioSource::get_volume_Injected(System.IntPtr)
+		void Register_UnityEngine_AudioSource_get_volume_Injected();
+		Register_UnityEngine_AudioSource_get_volume_Injected();
+
+		//System.Void UnityEngine.AudioSource::PlayHelper_Injected(System.IntPtr,System.UInt64)
+		void Register_UnityEngine_AudioSource_PlayHelper_Injected();
+		Register_UnityEngine_AudioSource_PlayHelper_Injected();
+
+		//System.Void UnityEngine.AudioSource::Stop_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_AudioSource_Stop_Injected();
+		Register_UnityEngine_AudioSource_Stop_Injected();
+
+		//System.Void UnityEngine.AudioSource::set_generatorObject_Injected(System.IntPtr,System.IntPtr)
+		void Register_UnityEngine_AudioSource_set_generatorObject_Injected();
+		Register_UnityEngine_AudioSource_set_generatorObject_Injected();
+
+		//System.Void UnityEngine.AudioSource::set_ignoreListenerPause_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_AudioSource_set_ignoreListenerPause_Injected();
+		Register_UnityEngine_AudioSource_set_ignoreListenerPause_Injected();
+
+		//System.Void UnityEngine.AudioSource::set_loop_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_AudioSource_set_loop_Injected();
+		Register_UnityEngine_AudioSource_set_loop_Injected();
+
+		//System.Void UnityEngine.AudioSource::set_playOnAwake_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_AudioSource_set_playOnAwake_Injected();
+		Register_UnityEngine_AudioSource_set_playOnAwake_Injected();
+
+		//System.Void UnityEngine.AudioSource::set_spatialBlend_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_AudioSource_set_spatialBlend_Injected();
+		Register_UnityEngine_AudioSource_set_spatialBlend_Injected();
+
+		//System.Void UnityEngine.AudioSource::set_volume_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_AudioSource_set_volume_Injected();
+		Register_UnityEngine_AudioSource_set_volume_Injected();
+
+	//End Registrations for type : UnityEngine.AudioSource
 
 	//Start Registrations for type : UnityEngine.Avatar
 
@@ -1590,9 +1638,17 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_CanvasGroup_set_alpha_Injected();
 		Register_UnityEngine_CanvasGroup_set_alpha_Injected();
 
+		//System.Void UnityEngine.CanvasGroup::set_blocksRaycasts_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_CanvasGroup_set_blocksRaycasts_Injected();
+		Register_UnityEngine_CanvasGroup_set_blocksRaycasts_Injected();
+
 		//System.Void UnityEngine.CanvasGroup::set_ignoreParentGroups_Injected(System.IntPtr,System.Boolean)
 		void Register_UnityEngine_CanvasGroup_set_ignoreParentGroups_Injected();
 		Register_UnityEngine_CanvasGroup_set_ignoreParentGroups_Injected();
+
+		//System.Void UnityEngine.CanvasGroup::set_interactable_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_CanvasGroup_set_interactable_Injected();
+		Register_UnityEngine_CanvasGroup_set_interactable_Injected();
 
 	//End Registrations for type : UnityEngine.CanvasGroup
 
@@ -1761,6 +1817,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Collider2D::get_offset_Injected(System.IntPtr,UnityEngine.Vector2&)
 		void Register_UnityEngine_Collider2D_get_offset_Injected();
 		Register_UnityEngine_Collider2D_get_offset_Injected();
+
+		//System.Void UnityEngine.Collider2D::set_usedByEffector_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_Collider2D_set_usedByEffector_Injected();
+		Register_UnityEngine_Collider2D_set_usedByEffector_Injected();
 
 	//End Registrations for type : UnityEngine.Collider2D
 
@@ -3678,6 +3738,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_LineRenderer_set_endWidth_Injected();
 		Register_UnityEngine_LineRenderer_set_endWidth_Injected();
 
+		//System.Void UnityEngine.LineRenderer::set_numCapVertices_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_LineRenderer_set_numCapVertices_Injected();
+		Register_UnityEngine_LineRenderer_set_numCapVertices_Injected();
+
 		//System.Void UnityEngine.LineRenderer::set_positionCount_Injected(System.IntPtr,System.Int32)
 		void Register_UnityEngine_LineRenderer_set_positionCount_Injected();
 		Register_UnityEngine_LineRenderer_set_positionCount_Injected();
@@ -3693,6 +3757,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.LineRenderer::set_textureMode_Injected(System.IntPtr,UnityEngine.LineTextureMode)
 		void Register_UnityEngine_LineRenderer_set_textureMode_Injected();
 		Register_UnityEngine_LineRenderer_set_textureMode_Injected();
+
+		//System.Void UnityEngine.LineRenderer::set_useWorldSpace_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_LineRenderer_set_useWorldSpace_Injected();
+		Register_UnityEngine_LineRenderer_set_useWorldSpace_Injected();
 
 	//End Registrations for type : UnityEngine.LineRenderer
 
@@ -4526,6 +4594,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Object_Internal_CloneSingle_Injected();
 		Register_UnityEngine_Object_Internal_CloneSingle_Injected();
 
+		//System.IntPtr UnityEngine.Object::Internal_InstantiateSingleWithParent_Injected(System.IntPtr,System.IntPtr,UnityEngine.Vector3&,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Object_Internal_InstantiateSingleWithParent_Injected();
+		Register_UnityEngine_Object_Internal_InstantiateSingleWithParent_Injected();
+
 		//System.IntPtr UnityEngine.Object::Internal_InstantiateSingle_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Quaternion&)
 		void Register_UnityEngine_Object_Internal_InstantiateSingle_Injected();
 		Register_UnityEngine_Object_Internal_InstantiateSingle_Injected();
@@ -4911,6 +4983,18 @@ void RegisterAllStrippedInternalCalls()
 		Register_UnityEngine_PhysicsScene2D_Raycast_Internal_Injected();
 
 	//End Registrations for type : UnityEngine.PhysicsScene2D
+
+	//Start Registrations for type : UnityEngine.PlatformEffector2D
+
+		//System.Void UnityEngine.PlatformEffector2D::set_surfaceArc_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_PlatformEffector2D_set_surfaceArc_Injected();
+		Register_UnityEngine_PlatformEffector2D_set_surfaceArc_Injected();
+
+		//System.Void UnityEngine.PlatformEffector2D::set_useOneWay_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_PlatformEffector2D_set_useOneWay_Injected();
+		Register_UnityEngine_PlatformEffector2D_set_useOneWay_Injected();
+
+	//End Registrations for type : UnityEngine.PlatformEffector2D
 
 	//Start Registrations for type : UnityEngine.Playables.PlayableDirector
 
@@ -7117,6 +7201,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.SceneManagement.SceneManager::GetSceneAt_Injected(System.Int32,UnityEngine.SceneManagement.Scene&)
 		void Register_UnityEngine_SceneManagement_SceneManager_GetSceneAt_Injected();
 		Register_UnityEngine_SceneManagement_SceneManager_GetSceneAt_Injected();
+
+		//System.Void UnityEngine.SceneManagement.SceneManager::MoveGameObjectToScene_Injected(System.IntPtr,UnityEngine.SceneManagement.Scene&)
+		void Register_UnityEngine_SceneManagement_SceneManager_MoveGameObjectToScene_Injected();
+		Register_UnityEngine_SceneManagement_SceneManager_MoveGameObjectToScene_Injected();
 
 	//End Registrations for type : UnityEngine.SceneManagement.SceneManager
 

@@ -2,3 +2,4 @@ Libraries/libiPhone-lib.a
 /build/
 *.ipa
 .DS_Store
+*_BurstDebugInformation_DoNotShip/
