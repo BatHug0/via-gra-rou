@@ -1038,6 +1038,14 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_AudioSource_PlayHelper_Injected();
 		Register_UnityEngine_AudioSource_PlayHelper_Injected();
 
+		//System.Void UnityEngine.AudioSource::PlayOneShotHelper_Injected(System.IntPtr,System.IntPtr,System.Single)
+		void Register_UnityEngine_AudioSource_PlayOneShotHelper_Injected();
+		Register_UnityEngine_AudioSource_PlayOneShotHelper_Injected();
+
+		//System.Void UnityEngine.AudioSource::SetPitch_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_AudioSource_SetPitch_Injected();
+		Register_UnityEngine_AudioSource_SetPitch_Injected();
+
 		//System.Void UnityEngine.AudioSource::Stop_Injected(System.IntPtr,System.Boolean)
 		void Register_UnityEngine_AudioSource_Stop_Injected();
 		Register_UnityEngine_AudioSource_Stop_Injected();
@@ -7069,6 +7077,10 @@ void RegisterAllStrippedInternalCalls()
 		//UnityEngine.Object[] UnityEngine.ResourcesAPIInternal::FindObjectsOfTypeAll(System.Type)
 		void Register_UnityEngine_ResourcesAPIInternal_FindObjectsOfTypeAll();
 		Register_UnityEngine_ResourcesAPIInternal_FindObjectsOfTypeAll();
+
+		//UnityEngine.Object[] UnityEngine.ResourcesAPIInternal::LoadAll_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,System.Type)
+		void Register_UnityEngine_ResourcesAPIInternal_LoadAll_Injected();
+		Register_UnityEngine_ResourcesAPIInternal_LoadAll_Injected();
 
 	//End Registrations for type : UnityEngine.ResourcesAPIInternal
 
